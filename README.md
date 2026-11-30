@@ -53,6 +53,37 @@ From [janestreet/agent_skills](https://github.com/janestreet/agent_skills):
 |---|---|
 | `socratic-tutor` | Takes you from your current level to genuine mastery of a topic using the maieutic (Socratic) method over several sessions |
 
+Optional (not installed):
+- `emilkowalski/skills`
+- `Kotlin/kotlin-agent-skills`
+- `yalishevant/kotlin-backend-agent-skills`
+- `confluentinc/agent-skills`
+- `apollographql/skills`
+- `vercel-labs/agent-skills`
+- `vercel/next.js`
+- `GoogleChrome/modern-web-guidance`
+- `android/skills`
+- `microsoft/playwright-cli`
+- `figma/mcp-server-guide`
+- `openai/skills`
+- `trailofbits/skills`
+- `supabase/agent-skills`
+- `planetscale/database-skills`
+- `mongodb/agent-skills`
+- `redis/agent-skills`
+- `oracle/skills`
+- `docker/skills`
+- `hashicorp/agent-skills`
+- `aws/agent-toolkit-for-aws`
+- `microsoft/azure-skills`
+- `google/skills`
+- `grafana/skills`
+- `datadog-labs/agent-skills`
+- `JetBrains/skills`
+- `expo/skills`
+- `awslabs/agent-plugins`
+- `Kotlin/kotlin-backend-agent-skills`
+
 ## Settings
 
 - Claude Code: [claude/settings.json](claude/settings.json), **which `setup.sh` installs**.
@@ -62,14 +93,7 @@ From [janestreet/agent_skills](https://github.com/janestreet/agent_skills):
 
 The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't install them**.
 
-- Figma
-- Linear
-- Notion
-- Sentry
-- Vercel
-- Cloudflare
-- Microsoft Learn
-- Superlogical Rex
+- GitHub
 - Gmail
 - Google Calendar
 - Google Drive
@@ -80,12 +104,31 @@ The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't insta
 - Claude Docs
 - Claude in Chrome
 - Control Chrome
+- Interactive Brokers (IBKR)
 - Granola
+- Github
+- Superlogical Rex
+- Notion
+
+Optional:
+- Chrome DevTools
+- Vercel
+- Cloudflare
+- Sentry
+- Figma
+- Linear
+- Microsoft Learn
+- Microsoft Docs
+- Microsoft Azure
 - Grafana Cloud
-
-## Catalog
-
-[CATALOG.md](CATALOG.md) lists the skills, plugins and MCP servers worth adding to a project that uses their technology. `setup.sh` **doesn't install them**.
+- Playwright
+- Datadog
+- AWS
+- Supabase
+- Confluent (Kafka, Flink)
+- Redis
+- Terraform
+- Google Cloud
 
 ## License
 
