@@ -2,9 +2,11 @@
 
 Most of my personal AI setup: my own skills, Claude Code settings, and the third-party skills and MCPs I use in some projects.
 
-## Setup
+## Requirements
 
-Needs Node.js, for `npx`.
+Node.js, for `npx`.
+
+## Setup
 
 ```bash
 ./setup.sh install
@@ -39,41 +41,51 @@ From [mattpocock/skills](https://github.com/mattpocock/skills):
 
 | Skill | Use it to |
 |---|---|
-| `grill-me` | Get interviewed about a plan until every decision is made. Uses `grilling` |
 | `handoff` | Write a handoff note so another session or agent can continue the work |
 | `teach` | Learn a topic over several sessions |
+| `grill-me` | Get interviewed about a plan until every decision is made. Uses `grilling` |
 | `wait-what` | Get the last message explained again in plain words |
 | `writing-for-agents` | Write skills and AGENTS.md files that agents follow |
 
-## MCP servers
+From [janestreet/agent_skills](https://github.com/janestreet/agent_skills):
 
-The MCP servers I use. Most are connectors on my claude.ai account, which Claude Code gets and Codex doesn't. `setup.sh` installs none of them.
-
-| Connector | Use it to |
+| Skill | Use it to |
 |---|---|
-| Claude Docs | Create and edit docs on claude.ai |
-| Figma | Read designs and write to the canvas |
-| Linear | Read and update issues and projects |
-| Notion | Read and write Notion pages and databases |
-| Sentry | Search errors, issues, traces and logs |
-| Vercel | Check deployments, logs and projects |
-| Cloudflare | Call the Cloudflare API and search its docs |
-| Microsoft Learn | Search Microsoft and Azure docs |
-| Superlogical Rex | Search the Rex beta's feedback, changelog and docs |
-| Gmail, Google Calendar | Read and draft mail; read and change events |
-| Google Drive, Docs, Sheets, Slides | Read and edit files in Google Drive |
-| Spotify | Search music and manage the library |
-| Claude in Chrome | Use my own Chrome, with my sign-ins. From the Claude Code desktop app, so only its sessions get it |
-| Control Chrome | Open, read and switch tabs in Chrome. From the Claude Code desktop app, so only its sessions get it |
-
-## Catalog
-
-[CATALOG.md](CATALOG.md) lists the skills, plugins and MCP servers worth adding to a project that uses their technology. `setup.sh` installs none of them.
+| `socratic-tutor` | Takes you from your current level to genuine mastery of a topic using the maieutic (Socratic) method over several sessions |
 
 ## Settings
 
 - Claude Code: [claude/settings.json](claude/settings.json), which `setup.sh` installs.
 - Codex: not kept here, because the ChatGPT app writes its own config file.
+
+## MCP servers & Plugins
+
+The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't install them**.
+
+- Figma
+- Linear
+- Notion
+- Sentry
+- Vercel
+- Cloudflare
+- Microsoft Learn
+- Superlogical Rex
+- Gmail
+- Google Calendar
+- Google Drive
+- Google Docs 
+- Google Sheets
+- Google Slides
+- Spotify
+- Claude Docs
+- Claude in Chrome
+- Control Chrome
+- Granola
+- Grafana Cloud
+
+## Catalog
+
+[CATALOG.md](CATALOG.md) lists the skills, plugins and MCP servers worth adding to a project that uses their technology. `setup.sh` installs none of them.
 
 ## License
 
