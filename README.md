@@ -129,6 +129,7 @@ Optional:
 - Redis
 - Terraform
 - Google Cloud
+- GoogleCloudPlatform/sre-plugin
 
 ## License
 
