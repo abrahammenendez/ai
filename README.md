@@ -55,7 +55,7 @@ From [janestreet/agent_skills](https://github.com/janestreet/agent_skills):
 
 ## Settings
 
-- Claude Code: [claude/settings.json](claude/settings.json), which `setup.sh` installs.
+- Claude Code: [claude/settings.json](claude/settings.json), **which `setup.sh` installs**.
 - Codex: not kept here, because the ChatGPT app writes its own config file.
 
 ## MCP servers & Plugins
@@ -85,7 +85,7 @@ The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't insta
 
 ## Catalog
 
-[CATALOG.md](CATALOG.md) lists the skills, plugins and MCP servers worth adding to a project that uses their technology. `setup.sh` installs none of them.
+[CATALOG.md](CATALOG.md) lists the skills, plugins and MCP servers worth adding to a project that uses their technology. `setup.sh` **doesn't install them**.
 
 ## License
 
