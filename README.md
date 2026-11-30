@@ -56,7 +56,7 @@ From [janestreet/agent_skills](https://github.com/janestreet/agent_skills):
 ## Settings
 
 - Claude Code: [claude/settings.json](claude/settings.json), **which `setup.sh` installs**.
-- Codex: not kept here, because the ChatGPT app writes its own config file.
+- ChatGPT Codex: not kept here, because the ChatGPT app writes its own config file.
 
 ## MCP servers & Plugins
 
