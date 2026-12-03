@@ -9,8 +9,7 @@ set -euo pipefail
 # are every folder in skills/.
 mattpocock_skills=(grill-me grilling handoff teach wait-what writing-for-agents)
 
-# Third-party skills installed from janestreet/skills. This repo's own skills
-# are every folder in skills/.
+# Third-party skills installed from janestreet/agent_skills.
 janestreet_skills=(socratic-tutor)
 
 repo=$(cd "$(dirname "$0")" && pwd)
@@ -18,7 +17,7 @@ own_skills=()
 for dir in "$repo"/skills/*/; do own_skills+=("$(basename "$dir")"); done
 
 settings="$HOME/.claude/settings.json"
-backup="$settings.before"      # your settings from before the first install
+backup="$settings.before"   # your settings from before the first install
 marker="$settings.after"    # present when install created settings.json
 
 skills() { npx -y skills@latest "$@"; }
@@ -63,12 +62,11 @@ case "${1:-}" in
     # With Claude Code alone it would copy into ~/.claude/skills only.
     skills add "$repo" -g -a claude-code codex -y
     skills add mattpocock/skills -g -a claude-code codex -y -s "${mattpocock_skills[@]}"
-    skills add mattpocock/skills -g -a claude-code codex -y -s "${janestreet_skills[@]}"
+    skills add janestreet/agent_skills -g -a claude-code codex -y -s "${janestreet_skills[@]}"
     ;;
   uninstall)
     command -v npx >/dev/null || { echo "Needs Node.js (npx)." >&2; exit 1; }
-    skills remove -g -y "${own_skills[@]}" "${mattpocock_skills[@]}"
-    skills remove -g -y "${own_skills[@]}" "${janestreet_skills[@]}"
+    skills remove -g -y "${own_skills[@]}" "${mattpocock_skills[@]}" "${janestreet_skills[@]}"
     # Leave no empty npx skills state behind.
     lock="$HOME/.agents/.skill-lock.json"
     if [ -f "$lock" ] && grep -q '"skills": {}' "$lock"; then rm "$lock"; fi

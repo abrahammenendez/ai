@@ -14,7 +14,7 @@ Node.js, for `npx`.
 
 This does two things:
 
-- Copies [claude/settings.json](claude/settings.json) to `~/.claude/settings.json`. When your file differs, it shows the difference and asks first. Your original is kept as `~/.claude/settings.json.before-ai`.
+- Copies [claude/settings.json](claude/settings.json) to `~/.claude/settings.json`. When your file differs, it shows the difference and asks first. Your original is kept as `~/.claude/settings.json.before`.
 - Installs the skills below with [skills](https://github.com/vercel-labs/skills). Each skill is kept once in `~/.agents/skills`, which Codex reads, and linked into `~/.claude/skills` for Claude Code.
 
 To update, run `git pull && ./setup.sh install`. To undo, run `./setup.sh uninstall`: it removes these skills and restores your original settings.
@@ -97,16 +97,14 @@ The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't insta
 - Gmail
 - Google Calendar
 - Google Drive
-- Google Docs 
+- Google Docs
 - Google Sheets
 - Google Slides
 - Spotify
 - Claude Docs
 - Claude in Chrome
 - Control Chrome
-- Interactive Brokers (IBKR)
 - Granola
-- Github
 - Superlogical Rex
 - Notion
 
@@ -117,8 +115,7 @@ Optional:
 - Sentry
 - Figma
 - Linear
-- Microsoft Learn
-- Microsoft Docs
+- Microsoft Learn (also comes with the Microsoft Docs plugin)
 - Microsoft Azure
 - Grafana Cloud
 - Playwright
