@@ -13,5 +13,7 @@
   "cleanupPeriodDays": 30,
   "agentPushNotifEnabled": true,
   "inputNeededNotifEnabled": true,
-  "enableWorkflows": false
+  "enableWorkflows": false,
+  "idleCompaction": false,
+  "switchModelsOnFlag": false
 }
