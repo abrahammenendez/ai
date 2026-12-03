@@ -32,7 +32,8 @@ install_settings() {
     echo "Settings already match."
   else
     diff -u "$settings" "$repo/claude/settings.json" || true
-    read -r -p "Replace $settings with the repo version shown above? [y/N] " answer
+    # No input (an agent or CI runs this) counts as no, so the skills still install.
+    read -r -p "Replace $settings with the repo version shown above? [y/N] " answer || answer=
     if [ "$answer" != y ]; then
       echo "Settings left unchanged."
       return
