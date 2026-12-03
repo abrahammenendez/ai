@@ -19,7 +19,7 @@ My Claude Code and Codex setup: settings, my own skills, and the third-party ski
 
 - The repo is public. Keep out personal details, secrets, and machine-specific paths; my personal instructions live in the dotfiles repo.
 - Name no model versions, tool versions, or counts: they go stale. Use aliases such as `opus`, and link to the source instead.
-- Link to third-party skills; never copy them here. Skills for a specific technology go in CATALOG.md, and changing it means updating its "Last reviewed" date.
+- Link to third-party skills; never copy them here. Skills for a specific technology go in README.md's "Optional (not installed)" list, never in `setup.sh`.
 - Every folder in `skills/` is installed in every project by `setup.sh`, so a skill belongs there only if it's useful everywhere. Each follows the Agent Skills specification (agentskills.io/specification): the folder name matches `name`, and SKILL.md stays under 500 lines.
 - Check a changed skill against its cases in `evals/`, running each case with and without the skill (Anthropic's skill-creator does this).
 - README.md's skill tables list what `skills/` and the third-party skill arrays in `setup.sh` install; change them together.
