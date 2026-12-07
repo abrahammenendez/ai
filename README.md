@@ -89,6 +89,10 @@ Optional (not installed):
 - Claude Code: [claude/settings.json](claude/settings.json), **which `setup.sh` installs**.
 - ChatGPT Codex: not kept here, because the ChatGPT app writes its own config file.
 
+## Goated prompts
+
+- Just a list of good useful prompts: [GOATED-PROMPTS.md](GOATED-PROMPTS.md). `setup.sh` **doesn't doesn't do anything with them**.
+
 ## MCP servers & Plugins
 
 The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't install them**.
