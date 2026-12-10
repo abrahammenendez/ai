@@ -9,7 +9,9 @@
   "attribution": {
     "sessionUrl": false
   },
-  "permissions": {},
+  "permissions": {
+    "allow": ["mcp__ccd_pr__set_monitor"]
+  },
   "cleanupPeriodDays": 30,
   "agentPushNotifEnabled": true,
   "inputNeededNotifEnabled": true,
