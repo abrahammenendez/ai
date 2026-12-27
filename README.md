@@ -91,7 +91,7 @@ Optional (not installed):
 
 ## Goated prompts
 
-- Just a list of good useful prompts: [GOATED-PROMPTS.md](GOATED-PROMPTS.md). `setup.sh` **doesn't doesn't do anything with them**.
+- Just a list of good useful prompts: [GOATED-PROMPTS.md](GOATED-PROMPTS.md). `setup.sh` **doesn't do anything with them**.
 
 ## MCP servers & Plugins
 
@@ -111,6 +111,8 @@ The MCP servers and connectors/plugins I like to use. `setup.sh` **doesn't insta
 - Granola
 - Superlogical Rex
 - Notion
+- Firecrawl
+- Hevy
 
 Optional:
 - Chrome DevTools
