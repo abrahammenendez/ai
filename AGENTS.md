@@ -32,5 +32,5 @@ My Claude Code and Codex setup: settings, my own skills, and the third-party ski
 - Change only what the task needs; list other problems you notice.
 - Ask before adding a dependency.
 - Before calling work done, run the narrowest checks that cover it, and name any check you didn't run.
-- When different readings of a request would lead to materially different work, ask before choosing; make routine calls yourself.
+- When different readings of a request would lead to materially different work, take the likelier one and say which; ask first only when a wrong guess is hard to undo.
 - Keep this file current: propose a one-line addition when you learn something non-obvious here, and remove lines that stop being true.
